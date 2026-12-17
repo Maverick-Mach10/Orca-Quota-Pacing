@@ -1,5 +1,17 @@
 # System Monitor
 
+## Requirements
+
+- **Windows only.** The worker uses Windows PowerShell and Windows APIs. macOS and Linux are not supported.
+- **NVIDIA GPU data** needs an NVIDIA card and driver that provide `nvidia-smi.exe`. Without one, GPU values show N/A.
+- **CPU load** works out of the box on any Windows PC.
+- **CPU temperature** is optional and uses the first source that answers:
+  1. **Core Temp** running in the same Windows session (best accuracy; also gives CPU power).
+  2. **HWiNFO** with *Shared Memory Support* enabled in its settings and *Sensor Status* open.
+  3. **Windows ACPI thermal zone** as a built-in estimate. It needs no extra software but can differ from the real CPU package temperature.
+
+  So Core Temp is recommended, not required. If none of the three answers, temperature shows N/A and everything else keeps working.
+
 Windows sidebar and status bar for Orca 1.4.248 or later. Open the activity icon in the right sidebar. The bar summarizes the first NVIDIA GPU and the tooltip lists all cards. Each sample starts two seconds after the previous update. Disable the plugin to stop monitoring.
 
 The trusted Node worker reads CPU time deltas across logical processors and directly executes nvidia-smi.exe from System32, NVIDIA Corporation\NVSMI under Program Files, or absolute drive paths on PATH, in that order. GPU values come from the driver in MiB. Missing readings show N/A. No storage, network or package install is needed.
