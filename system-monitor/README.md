@@ -14,6 +14,13 @@ Windows sidebar and status bar for Orca 1.4.248 or later. Open the activity icon
 
   Core Temp is recommended, not required. If none of the three answers, the temperature shows N/A and everything else keeps working.
 
+## Installation
+
+1. Download or clone this repository.
+2. In Orca, load the plugin from the repository root: `orca plugin dev load system-monitor`.
+3. Review Orca's approval prompt and approve it. The plugin runs its own worker process, so Orca asks first.
+4. Open the activity icon in the right sidebar.
+
 ## Reading the display
 
 LP numbers are zero-based logical processors. The up arrow shows the busiest logical processor's load. VRAM numbers on the bar are in MiB. The tooltip lists loads in LP order when space permits. Missing readings show N/A.
@@ -40,4 +47,4 @@ Each NVIDIA card reports `power.draw` in watts alongside its other metrics. The 
 
 ## Development
 
-Run `orca plugin test .` and `orca plugin check .` in this folder. Use `orca plugin dev load .` and review Orca's approval prompt. Development edits can run automatically after approval.
+Run `orca plugin test .` and `orca plugin check .` in this folder. Development edits can run automatically after approval.
