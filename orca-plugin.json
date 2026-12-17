@@ -2,8 +2,15 @@
   "manifestVersion": 2,
   "id": "bot-quota-pacing",
   "name": "Maverick Quota Pacing",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Read-only quota pacing panel per bot, verified provider/account/pool, and active window.",
+  "author": {
+    "name": "Maverick-Mach10",
+    "url": "https://github.com/Maverick-Mach10"
+  },
+  "repository": "https://github.com/Maverick-Mach10/Orca-Quota-Pacing",
+  "license": "MIT",
+  "homepage": "https://github.com/Maverick-Mach10/Orca-Quota-Pacing",
   "engines": {
     "orca": ">=1.4.246"
   },
