@@ -1,21 +1,12 @@
-# Orca Quota Pacing
+## Orca Desktop
 
-Free, read-only quota pacing for [Orca](https://github.com/stablyai/orca). A standalone local Orca `worker-panel` plugin (`trusted-worker`) plus a zero-token PowerShell script that show each agent pool's window, used and remaining %, time left, and a pace verdict: `SURPLUS`, `ON PACE`, `THROTTLE` or `WAIT RESET`.
+Free Orca plugins for Windows by Maverick_Mach10.
 
-- **How it works:** the plugin runs `check_orca_quota.ps1 -Json` from the plugin folder and reads `%APPDATA%\orca\orca-usage-readings.json` read-only. It makes no network calls.
-- **Permissions:** `storage:own` only (no terminal, agent, workspace, settings or network capabilities).
-- **Script on its own:** `pwsh -File .\check_orca_quota.ps1` (add `-Json` for JSON output).
-
-## Validate / test / check
-
-Run these from the repository root:
-
-```powershell
-orca plugin validate .
-orca plugin test .
-orca plugin check .
-```
+| Plugin | Description |
+|--------|-------------|
+| [quota-pacing/](./quota-pacing/) | Zero-token quota pacing for Orca agent pools, showing each pool's window, used %, time left, and pace verdict: SURPLUS, ON PACE, THROTTLE or WAIT RESET. |
+| [system-monitor/](./system-monitor/) | Live CPU and NVIDIA GPU utilization, temperature and video memory monitoring. |
 
 ## License
 
-MIT. Free to use and modify, as long as the copyright notice in `LICENSE` stays, which credits the author.
+MIT. Free to use and modify, as long as the copyright notice in LICENSE stays, which credits the author.

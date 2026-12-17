@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "system-monitor",
+  "name": "System Monitor",
+  "version": "0.1.0",
+  "description": "Live CPU and NVIDIA GPU utilization, temperature and video memory on Windows.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "system-monitor",
+        "title": "System Monitor",
+        "icon": "activity",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "hardware",
+        "text": "CPU …  GPU …",
+        "icon": "activity"
+      }
+    ]
+  },
+  "capabilities": []
+}
