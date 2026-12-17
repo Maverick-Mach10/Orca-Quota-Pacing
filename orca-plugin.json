@@ -1,9 +1,8 @@
 {
   "manifestVersion": 2,
-  "publisher": "caleadfooter",
   "id": "bot-quota-pacing",
   "name": "Maverick Quota Pacing",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Read-only quota pacing panel per bot, verified provider/account/pool, and active window.",
   "engines": {
     "orca": ">=1.4.246"
