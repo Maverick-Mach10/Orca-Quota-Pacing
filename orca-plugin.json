@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "bot-quota-pacing",
-  "name": "Maverick Quota Pacing",
-  "version": "0.1.13",
+  "name": "Quota Pacing",
+  "version": "0.1.14",
   "description": "Read-only quota pacing panel per bot, verified provider/account/pool, and active window.",
   "author": {
     "name": "Maverick-Mach10",
