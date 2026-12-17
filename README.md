@@ -8,7 +8,7 @@ Free, read-only quota pacing for [Orca](https://github.com/stablyai/orca). A sta
 
 ## Installation
 
-1. Install it from Orca's plugin directory, or run `orca plugin install Maverick-Mach10/Orca-Quota-Pacing`.
+1. In Orca, open the plugin directory, search for **Quota Pacing** and install it.
 2. Review Orca's approval prompt and approve it. The plugin runs its own worker process, so Orca asks first.
 3. Open the plugin's panel from the right sidebar.
 
